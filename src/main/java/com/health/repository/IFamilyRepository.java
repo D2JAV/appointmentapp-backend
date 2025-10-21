@@ -1,4 +1,10 @@
+
 package com.health.repository;
 
-public interface IFamilyRepository {
+import com.health.model.Family;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface IFamilyRepository extends IGenericRepository<Family, Integer> {
+
 }

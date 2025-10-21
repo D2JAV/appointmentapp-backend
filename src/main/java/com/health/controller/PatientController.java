@@ -2,6 +2,7 @@ package com.health.controller;
 
 import com.health.dto.PatientDTO;
 import com.health.model.Patient;
+import com.health.service.IMedicService;
 import com.health.service.IPatientService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
@@ -26,6 +27,7 @@ public class PatientController {
     private final IPatientService service;
     @Qualifier("defaultMapper")
     private final ModelMapper modelMapper;
+
 
     @GetMapping
     public ResponseEntity<List<PatientDTO>>  findAll() throws Exception{
@@ -53,6 +55,7 @@ public class PatientController {
         // Patient obj = service.save(patient);
         //Patient obj = service.save(modelMapper.map(dto, Patient.class));
         Patient obj = service.save(convertToEntity(dto));
+
         URI location = ServletUriComponentsBuilder.fromCurrentRequest().path("/{id}").buildAndExpand(obj.getIdPatient()).toUri();
         // return ResponseEntity.ok(obj);
         //return new ResponseEntity<>(obj, HttpStatus.CREATED);

@@ -1,4 +1,9 @@
 package com.health.repository;
 
-public interface IProductRepository {
+import com.health.model.Product;
+import org.springframework.stereotype.Repository;
+
+ @Repository
+public interface IProductRepository extends IGenericRepository<Product, Integer> {
+
 }

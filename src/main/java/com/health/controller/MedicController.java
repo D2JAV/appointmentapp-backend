@@ -2,6 +2,7 @@ package com.health.controller;
 
 import com.health.dto.MedicDTO;
 import com.health.model.Medic;
+import com.health.service.IExamService;
 import com.health.service.IMedicService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;

@@ -1,6 +1,5 @@
 package com.health.model;
 
-import com.mysql.cj.xdevapi.DatabaseObject;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;

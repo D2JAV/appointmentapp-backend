@@ -26,9 +26,10 @@ import static org.springframework.hateoas.server.mvc.WebMvcLinkBuilder.methodOn;
 public class SpecialtyController {
 
     //@Autowired
-    private final ISpecialtyService service;
+     private final ISpecialtyService service;
     @Qualifier("defaultMapper")
     private final ModelMapper modelMapper;
+
 
     @GetMapping
     public ResponseEntity<List<SpecialtyDTO>> findAll() throws Exception {

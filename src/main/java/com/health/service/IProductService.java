@@ -1,4 +1,7 @@
 package com.health.service;
 
-public class IProductService {
+import com.health.model.Product;
+
+public interface IProductService extends IGenericService<Product, Integer> {
+
 }

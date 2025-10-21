@@ -21,7 +21,7 @@ public class MapperConfig {
         modelMapper.createTypeMap(MedicDTO.class, Medic.class)
                 .addMapping(MedicDTO::getPrimaryName, (dest, v) -> dest.setFirstName((String) v))
                 .addMapping(MedicDTO::getSurname, (dest, v) -> dest.setLastName((String) v))
-                .addMapping(MedicDTO::getPhoto, (dest, v) -> dest.setPhotoUrl((String) v));
+                .addMapping(MedicDTO::getPhoto, (dest, v) -> dest.setPhotoUrl((String) v)) ;
 
         //Lectura
         modelMapper.createTypeMap(Medic.class, MedicDTO.class)
